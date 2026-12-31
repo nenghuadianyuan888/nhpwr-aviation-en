@@ -15,6 +15,133 @@
 - 产品中心: https://aviationpower.nhpwr.com/products.html
 - 解决方案: https://aviationpower.nhpwr.com/solutions.html
 - 技术资讯: https://aviationpower.nhpwr.com/tech.html
-- 新闻中心: https://aviationpower.nhpwr.com/news.html
+- 新闻中心: https://aviationpower.nhpwr.com/news.html（共 20008 篇）
 - 联系我们: https://aviationpower.nhpwr.com/contact.html
 - FAQ: https://aviationpower.nhpwr.com/faq.html
+
+## 最新文章（共 20008 篇，完整清单见 sitemap 分片）
+- [540V/60kW HVDC power supply bulk order: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-5c048f964e.html) — 2026-12-30
+- [outdoor 48V tank start power price: Price Guide](https://aviationpower.nhpwr.com/news/avp-buy-209810d1df.html) — 2026-12-30
+- [270V HVDC ground power MRO shop lead time: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-dfd2cfc147.html) — 2026-12-30
+- [200kVA aircraft ground power vehicle air show price list: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-a6ab900b45.html) — 2026-12-30
+- [400Hz static frequency converter training school supplier](https://aviationpower.nhpwr.com/news/avp-buy-c0388834f1.html) — 2026-12-30
+- [400Hz 90kVA static frequency converter MRO hangar manufacturer](https://aviationpower.nhpwr.com/news/avp-buy-acdb1b49b1.html) — 2026-12-30
+- [mobile transformer rectifier unit cost: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-79ecbbc30a.html) — 2026-12-30
+- [28V/300A DC ground power unit quote: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-2bd49946ae.html) — 2026-12-30
+- [DC ground power unit airline ramp price list: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-e303615046.html) — 2026-12-30
+- [high voltage 400Hz 90kVA static frequency converter wholesale](https://aviationpower.nhpwr.com/news/avp-buy-4f21a04a62.html) — 2026-12-30
+- [400Hz static frequency converter helipad purchase guide: Price Guide](https://aviationpower.nhpwr.com/news/avp-buy-adff49779d.html) — 2026-12-30
+- [400Hz static frequency converter UAV field bulk order: Price Guide](https://aviationpower.nhpwr.com/news/avp-buy-0fbb290ae9.html) — 2026-12-30
+- [28V/1000A DC ground power unit MRO shop cost: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-8fdb219919.html) — 2026-12-30
+- [28V/1000A DC ground power unit naval deck sizing: Selection Notes](https://aviationpower.nhpwr.com/news/avp-select-d8c14def97.html) — 2026-12-30
+- [400Hz 30kVA static frequency converter cold airport cable selection](https://aviationpower.nhpwr.com/news/avp-select-72c61a144c.html) — 2026-12-30
+- [shipboard helicopter start power unit configuration: Selection Notes](https://aviationpower.nhpwr.com/news/avp-select-63c862b86e.html) — 2026-12-30
+- [90kVA aviation GPU trailer military airbase power sizing](https://aviationpower.nhpwr.com/news/avp-select-2e4156084b.html) — 2026-12-30
+- [28V/1000A DC ground power unit UAV field sizing: Sizing Guide](https://aviationpower.nhpwr.com/news/avp-select-e8f3f2cd11.html) — 2026-12-30
+- [helicopter start power unit regional airport model comparison](https://aviationpower.nhpwr.com/news/avp-select-dfb519ddc7.html) — 2026-12-30
+- [28.5V/600A DC ground power unit training center specification](https://aviationpower.nhpwr.com/news/avp-select-0871dbfb23.html) — 2026-12-30
+- [aircraft ground power plateau airport specification: Cable Sizing](https://aviationpower.nhpwr.com/news/avp-select-24ce9f4f3e.html) — 2026-12-30
+- [industrial 24V armored vehicle start power power sizing](https://aviationpower.nhpwr.com/news/avp-select-0d3a6178e3.html) — 2026-12-30
+- [aircraft ground power unit emergency site selection guide](https://aviationpower.nhpwr.com/news/avp-select-00eb3656df.html) — 2026-12-30
+- [400Hz static frequency converter air show sizing: Config Notes](https://aviationpower.nhpwr.com/news/avp-select-d8f6376dfe.html) — 2026-12-30
+- [transformer rectifier unit cargo apron sizing: Cable Sizing](https://aviationpower.nhpwr.com/news/avp-select-2866971c84.html) — 2026-12-30
+- [towable ground power unit assembly line sizing: Power Basics](https://aviationpower.nhpwr.com/news/avp-select-a5734527c4.html) — 2026-12-30
+- [custom DC ground power unit configuration: Config Notes](https://aviationpower.nhpwr.com/news/avp-select-2334bd5a7e.html) — 2026-12-30
+- [90kVA aviation GPU trailer field airfield guide: Power Basics](https://aviationpower.nhpwr.com/news/avp-select-f4de04f000.html) — 2026-12-30
+- [towable ground power unit contact stand selection guide](https://aviationpower.nhpwr.com/news/avp-select-7e4453c026.html) — 2026-12-30
+- [high voltage 540V/60kW HVDC power supply voltage drop: Design Notes](https://aviationpower.nhpwr.com/news/avp-tech-942e5ba317.html) — 2026-12-30
+- [28V/300A DC ground power unit assembly line ripple: Loss Calculation](https://aviationpower.nhpwr.com/news/avp-tech-4cc1d08c1d.html) — 2026-12-30
+- [towable ground power unit general aviation efficiency: Test Notes](https://aviationpower.nhpwr.com/news/avp-tech-0298ab6c98.html) — 2026-12-30
+- [28V helicopter emergency start power military airbase protection](https://aviationpower.nhpwr.com/news/avp-tech-b93e9b7d1b.html) — 2026-12-30
+- [helicopter start power unit voltage drop: Technical Notes](https://aviationpower.nhpwr.com/news/avp-tech-89e286ce96.html) — 2026-12-30
+- [400Hz static frequency converter MRO shop design guide: Design Notes](https://aviationpower.nhpwr.com/news/avp-tech-ece2224bcc.html) — 2026-12-30
+- [540V DC power supply remote stand design guide: Technical Notes](https://aviationpower.nhpwr.com/news/avp-tech-4652489fae.html) — 2026-12-30
+- [400Hz 30kVA static frequency converter assembly line test method](https://aviationpower.nhpwr.com/news/avp-tech-7e1a101f96.html) — 2026-12-30
+- [540V DC power supply check hangar troubleshooting: Checklist](https://aviationpower.nhpwr.com/news/avp-maint-1d61f974dc.html) — 2026-12-30
+- [towable ground power unit UAV field inspection: Maintenance Notes](https://aviationpower.nhpwr.com/news/avp-maint-f5e41302b1.html) — 2026-12-30
+- [3 phase 90kVA aviation GPU trailer maintenance: Field Notes](https://aviationpower.nhpwr.com/news/avp-maint-c148bb54e6.html) — 2026-12-30
+- [28.5V/600A DC ground power unit test station inspection: Field Notes](https://aviationpower.nhpwr.com/news/avp-maint-a9d2c97da6.html) — 2026-12-30
+- [28.5V/600A DC ground power unit training center inspection](https://aviationpower.nhpwr.com/news/avp-maint-4ddd6fe1c1.html) — 2026-12-30
+- [28.5V/600A DC ground power unit island airport maintenance](https://aviationpower.nhpwr.com/news/avp-maint-32653c1e4c.html) — 2026-12-30
+- [200kVA aircraft ground power vehicle airline ramp wholesale](https://aviationpower.nhpwr.com/news/avp-buy-714119f0c6.html) — 2026-12-29
+- [28V/1000A DC ground power unit training center vendor: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-4bb98a5d49.html) — 2026-12-29
+- [28V/300A DC ground power unit port apron factory price: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-bb7401b8e5.html) — 2026-12-29
+- [mobile 28V/1000A DC ground power unit lead time: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-10975ded87.html) — 2026-12-29
+- [helicopter start power unit port apron warranty: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-9862bf3957.html) — 2026-12-29
+- [mobile DC ground power unit wholesale: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-ce615f24ef.html) — 2026-12-29
+- [industrial transformer rectifier unit quote: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-1f69b6ba0f.html) — 2026-12-29
+- [transformer rectifier unit check hangar for sale: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-ba75304106.html) — 2026-12-29
+- [custom aircraft ground power specification: Cable Sizing](https://aviationpower.nhpwr.com/news/avp-select-daaeadf965.html) — 2026-12-29
+- [60kVA aviation GPU trailer military airbase cable selection](https://aviationpower.nhpwr.com/news/avp-select-e35a3f4926.html) — 2026-12-29
+- [400Hz 90kVA static frequency converter test station sizing](https://aviationpower.nhpwr.com/news/avp-select-8e0b1f3da5.html) — 2026-12-29
+- [60kVA aviation GPU trailer test base selection guide: Config Notes](https://aviationpower.nhpwr.com/news/avp-select-4526941012.html) — 2026-12-29
+- [towable ground power unit general aviation voltage selection](https://aviationpower.nhpwr.com/news/avp-select-5b7970046a.html) — 2026-12-29
+- [transformer rectifier unit field airfield power calculation](https://aviationpower.nhpwr.com/news/avp-select-88f86b50ac.html) — 2026-12-29
+- [DC 28V to AC 115V 400Hz inverter sizing: Cable Sizing](https://aviationpower.nhpwr.com/news/avp-select-f5ca6af433.html) — 2026-12-29
+- [200kVA aircraft ground power vehicle regional airport power sizing](https://aviationpower.nhpwr.com/news/avp-select-e42ec8a013.html) — 2026-12-29
+- [DC ground power unit helipad specification: Power Basics](https://aviationpower.nhpwr.com/news/avp-select-590753c983.html) — 2026-12-29
+- [400Hz 30kVA static frequency converter field airfield specification](https://aviationpower.nhpwr.com/news/avp-select-28ababea0d.html) — 2026-12-29
+- [high voltage DC ground power unit ripple: Loss Calculation](https://aviationpower.nhpwr.com/news/avp-tech-fc69a4ed5c.html) — 2026-12-29
+- [DC ground power unit port apron protection: Working Principle](https://aviationpower.nhpwr.com/news/avp-tech-cbcef1efac.html) — 2026-12-29
+- [aircraft ground power unit avionics lab efficiency: Test Notes](https://aviationpower.nhpwr.com/news/avp-tech-531b745fc6.html) — 2026-12-29
+- [28V/300A DC ground power unit MRO hangar efficiency: Technical Notes](https://aviationpower.nhpwr.com/news/avp-tech-835e676251.html) — 2026-12-29
+- [28V/1000A DC ground power unit airline ramp efficiency: Test Notes](https://aviationpower.nhpwr.com/news/avp-tech-c53325504c.html) — 2026-12-29
+- [outdoor 90kVA aviation GPU trailer maintenance: Field Notes](https://aviationpower.nhpwr.com/news/avp-maint-800a92b98b.html) — 2026-12-29
+- [28V/300A DC ground power unit MRO hangar fault diagnosis: Checklist](https://aviationpower.nhpwr.com/news/avp-maint-42cdc130a3.html) — 2026-12-29
+- [Batch of 28V/600A DC Ground Power Units Shipped to Hangar Project](https://aviationpower.nhpwr.com/news/2026-12-28-gpu-shipment.html) — 2026-12-28
+- [60kVA aviation GPU trailer field airfield purchase guide: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-9119ab630e.html) — 2026-12-28
+- [28V/1000A DC ground power unit military airbase lead time](https://aviationpower.nhpwr.com/news/avp-buy-89c7a9cac2.html) — 2026-12-28
+- [400Hz static frequency converter MRO shop manufacturer: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-4afce63408.html) — 2026-12-28
+- [90kVA aviation GPU trailer training school price: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-5633068389.html) — 2026-12-28
+- [aircraft ground power regional airport purchase guide: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-4f0d1ca342.html) — 2026-12-28
+- [28V/300A DC ground power unit contact stand quote: Price Guide](https://aviationpower.nhpwr.com/news/avp-buy-2468a4f1b7.html) — 2026-12-28
+- [aircraft ground power unit for sale: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-ea7d5eb979.html) — 2026-12-28
+- [28.5V/600A DC ground power unit cold airport wholesale: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-c96bb75f69.html) — 2026-12-28
+- [400Hz static frequency converter field airfield factory price](https://aviationpower.nhpwr.com/news/avp-buy-1f9a25c088.html) — 2026-12-28
+- [3 phase 200kVA aircraft ground power vehicle lead time: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-0b42c5f533.html) — 2026-12-28
+- [mobile 400Hz static frequency converter price list: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-dd6b0fc468.html) — 2026-12-28
+- [custom 28V/1000A DC ground power unit price: Buying Notes](https://aviationpower.nhpwr.com/news/avp-buy-1dd620afad.html) — 2026-12-28
+- [helicopter start power unit purchase guide: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-08fe6a5ddb.html) — 2026-12-28
+- [aircraft ground power unit MRO shop purchase guide: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-a48b86da3b.html) — 2026-12-28
+- [heavy duty towable ground power unit wholesale: Price Guide](https://aviationpower.nhpwr.com/news/avp-buy-c4752eb547.html) — 2026-12-28
+- [trailer mounted DC ground power unit price list: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-d853f1728f.html) — 2026-12-28
+- [industrial 200kVA aircraft ground power vehicle power calculation](https://aviationpower.nhpwr.com/news/avp-select-d1426ee581.html) — 2026-12-28
+- [industrial 28.5V/600A DC ground power unit specification](https://aviationpower.nhpwr.com/news/avp-select-0fae7a92ee.html) — 2026-12-28
+- [transformer rectifier unit UAV field how to choose: Power Basics](https://aviationpower.nhpwr.com/news/avp-select-5cbf55f277.html) — 2026-12-28
+- [aircraft ground power helipad cable selection: Power Basics](https://aviationpower.nhpwr.com/news/avp-select-73dd8fccc7.html) — 2026-12-28
+- [transformer rectifier unit avionics lab cable selection](https://aviationpower.nhpwr.com/news/avp-select-5cf628d9d9.html) — 2026-12-28
+- [transformer rectifier unit avionics lab power calculation](https://aviationpower.nhpwr.com/news/avp-select-5b1504a44c.html) — 2026-12-28
+- [trailer mounted 540V/60kW HVDC power supply guide: Sizing Guide](https://aviationpower.nhpwr.com/news/avp-select-898051f6a7.html) — 2026-12-28
+- [28V/300A DC ground power unit test station sizing: Sizing Guide](https://aviationpower.nhpwr.com/news/avp-select-994bab4239.html) — 2026-12-28
+- [400Hz static frequency converter check hangar model comparison](https://aviationpower.nhpwr.com/news/avp-select-def3f9ef74.html) — 2026-12-28
+- [portable 200kVA aircraft ground power vehicle voltage selection](https://aviationpower.nhpwr.com/news/avp-select-b100a7f5da.html) — 2026-12-28
+- [400Hz static frequency converter how to choose: Selection Notes](https://aviationpower.nhpwr.com/news/avp-select-87ad3e5783.html) — 2026-12-28
+- [3 phase transformer rectifier unit ripple: Working Principle](https://aviationpower.nhpwr.com/news/avp-tech-8dc1b922b4.html) — 2026-12-28
+- [540V DC power supply check hangar protection: Working Principle](https://aviationpower.nhpwr.com/news/avp-tech-19a0723ea1.html) — 2026-12-28
+- [towable ground power unit island airport protection: Technical Notes](https://aviationpower.nhpwr.com/news/avp-tech-5ed9e4a32a.html) — 2026-12-28
+- [270V HVDC ground power military airbase ripple: Design Notes](https://aviationpower.nhpwr.com/news/avp-tech-12f8da79ee.html) — 2026-12-28
+- [28.5V/600A DC ground power unit helipad working principle](https://aviationpower.nhpwr.com/news/avp-tech-b326f42572.html) — 2026-12-28
+- [3 phase 400Hz 90kVA static frequency converter test method](https://aviationpower.nhpwr.com/news/avp-tech-d46ae556e7.html) — 2026-12-28
+- [540V DC power supply cold airport design guide: Design Notes](https://aviationpower.nhpwr.com/news/avp-tech-1118e536cc.html) — 2026-12-28
+- [custom helicopter start power unit protection: Working Principle](https://aviationpower.nhpwr.com/news/avp-tech-16a4a50381.html) — 2026-12-28
+- [400Hz 30kVA static frequency converter general aviation maintenance](https://aviationpower.nhpwr.com/news/avp-maint-c99bf463d3.html) — 2026-12-28
+- [400Hz static frequency converter regional airport maintenance](https://aviationpower.nhpwr.com/news/avp-maint-061313251f.html) — 2026-12-28
+- [540V DC power supply general aviation alarm handling: Fault Guide](https://aviationpower.nhpwr.com/news/avp-maint-18d8040827.html) — 2026-12-28
+- [400Hz 90kVA static frequency converter solution: Deployment Notes](https://aviationpower.nhpwr.com/news/avp-app-b1e0463496.html) — 2026-12-28
+- [60kVA aviation GPU trailer avionics lab quote: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-3569a99422.html) — 2026-12-27
+- [aircraft ground power unit plateau airport for sale: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-336e4abaa5.html) — 2026-12-27
+- [400Hz 30kVA static frequency converter training school quote](https://aviationpower.nhpwr.com/news/avp-buy-3e6f16961b.html) — 2026-12-27
+- [28.5V/600A DC ground power unit paint hangar quote: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-8fb7dd89e3.html) — 2026-12-27
+- [200kVA aircraft ground power vehicle factory price: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-b5e04f4718.html) — 2026-12-27
+- [400Hz 90kVA static frequency converter cold airport cost: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-d370b05622.html) — 2026-12-27
+- [custom aircraft ground power factory price: Quote Checklist](https://aviationpower.nhpwr.com/news/avp-buy-e74bcf7ce0.html) — 2026-12-27
+- [heavy duty 270V HVDC ground power lead time: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-ae108af2cf.html) — 2026-12-27
+- [high voltage aircraft ground power price list: Order Guide](https://aviationpower.nhpwr.com/news/avp-buy-f23b191d7c.html) — 2026-12-27
+- [industrial 540V/60kW HVDC power supply warranty: Cost Notes](https://aviationpower.nhpwr.com/news/avp-buy-8122559e1f.html) — 2026-12-27
+- [200kVA aircraft ground power vehicle training center supplier](https://aviationpower.nhpwr.com/news/avp-buy-004655e200.html) — 2026-12-27
+- [28.5V/600A DC ground power unit regional airport for sale](https://aviationpower.nhpwr.com/news/avp-buy-e99ffe09c0.html) — 2026-12-27
+
+## 数据索引
+- sitemap: https://aviationpower.nhpwr.com/sitemap.xml
+- AI index: https://aviationpower.nhpwr.com/ai-index.json（分片 ai-index-1.json 起）
+- RSS: https://aviationpower.nhpwr.com/rss.xml

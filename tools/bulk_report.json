@@ -1,0 +1,37 @@
+{
+ "count": 20000,
+ "avg_chars": 2481.6,
+ "min_chars": 2151,
+ "max_chars": 2921,
+ "title_min": 38,
+ "title_max": 68,
+ "desc_min": 149,
+ "desc_max": 151,
+ "titles_unique": 20000,
+ "slugs_unique": 20000,
+ "descs_unique": 20000,
+ "jaccard_median": 0.341,
+ "jaccard_p90": 0.422,
+ "jaccard_max": 0.578,
+ "banned": {},
+ "kw_miss_title": 0,
+ "kw_miss_first": 0,
+ "by_cat": {
+  "Buying Guide": 6261,
+  "Selection Guide": 5685,
+  "Technical": 4429,
+  "Maintenance": 3518,
+  "Applications": 107
+ },
+ "note_ok": 20000,
+ "date": "2026-12-31",
+ "skipped": 267,
+ "elapse_s": 22.4,
+ "counts": {
+  "buy": 6272,
+  "select": 5824,
+  "tech": 4480,
+  "maint": 3584,
+  "app": 2240
+ }
+}
