@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aviationpower.nhpwr.com/sitemap.xml

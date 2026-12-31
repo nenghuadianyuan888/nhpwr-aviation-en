@@ -1,0 +1,20 @@
+# Nenghua Aviation Power (aviationpower.nhpwr.com)
+
+> Nenghua manufactures aircraft ground power units: 28V DC GPU, 115V 400Hz static frequency converters, 270V/540V HVDC supplies, TRU rectifiers, inverters, towable GPU trailers and helicopter start power.
+
+## 产品分类
+- 28V DC Ground Power: https://aviationpower.nhpwr.com/category/28v-dc.html — 28V/28.5V DC ground power units, 100A–1500A, cabinet, portable and trailer versions.
+- 115V 400Hz Ground Power: https://aviationpower.nhpwr.com/category/400hz.html — 115V/200V 400Hz static frequency converters and rotary converters, 5kVA–200kVA.
+- 270V / 540V HVDC Ground Power: https://aviationpower.nhpwr.com/category/270v-540v.html — 270V and 540V high-voltage DC ground power for more-electric aircraft, UAV and eVTOL testing, 10kW–200kW.
+- Inverter & TRU: https://aviationpower.nhpwr.com/category/inverter-tru.html — DC to AC static inverters and 400Hz to 28V/270V transformer rectifier units.
+- Towable & Mobile GPU: https://aviationpower.nhpwr.com/category/trailer-mobile.html — Towable GPU trailers and vehicle-mounted ground power, 60kVA–200kVA, plus line power and bridge-mounted power.
+- Helicopter & Military Start Power: https://aviationpower.nhpwr.com/category/military-heli.html — 28V helicopter emergency start power and 24V/48V armored vehicle start power, wide-temperature and salt-spray resistant.
+
+## 关键页面
+- 首页: https://aviationpower.nhpwr.com/
+- 产品中心: https://aviationpower.nhpwr.com/products.html
+- 解决方案: https://aviationpower.nhpwr.com/solutions.html
+- 技术资讯: https://aviationpower.nhpwr.com/tech.html
+- 新闻中心: https://aviationpower.nhpwr.com/news.html
+- 联系我们: https://aviationpower.nhpwr.com/contact.html
+- FAQ: https://aviationpower.nhpwr.com/faq.html
